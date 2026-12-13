@@ -1,1 +1,6 @@
-# venus-phase-calculator
+金星相位分析器 v1.1
+根据赤经赤纬或者金星太阳的距离角，推导出金星的亮面占比；
+或者根据亮面占比推导距离角。
+
+运行指令：./程序名 -n 或 -p 或 -d 或 -k 或 -v
+编译：clang vecal.c -o vecal -lm
